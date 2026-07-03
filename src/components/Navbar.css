@@ -1,0 +1,33 @@
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+    background:#071126;
+}
+
+.logo{
+    color:white;
+    font-size:36px;
+    font-weight:bold;
+}
+
+ul{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+li{
+    color:white;
+    cursor:pointer;
+}
+
+button{
+    background:#2f80ff;
+    color:white;
+    border:none;
+    padding:12px 28px;
+    border-radius:30px;
+    cursor:pointer;
+}
